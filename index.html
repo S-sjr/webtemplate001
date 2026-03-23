@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- 这里是网站的头部信息，包含标题和CSS链接 -->
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">My Portfolio</a>
+            <button class="hamburger-btn" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 首页横幅 - 图片轮播 -->
+    <section id="home" class="hero">
+        <!-- 轮播图片容器 -->
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="asset/img/主图/PJ 1.jpg" alt="Portfolio Main Image 1">
+            </div>
+            <div class="slide fade">
+                <img src="asset/img/主图/PJ 2.jpg" alt="Portfolio Main Image 2">
+            </div>
+            <div class="slide fade">
+                <img src="asset/img/主图/PJ 3.jpg" alt="Portfolio Main Image 3">
+            </div>
+            <div class="slide fade">
+                <img src="asset/img/主图/PJ 4.jpg" alt="Portfolio Main Image 4">
+            </div>
+            <div class="slide fade">
+                <img src="asset/img/主图/PJ 5.jpg" alt="Portfolio Main Image 5">
+            </div>
+        </div>
+        
+        <!-- 轮播文字内容 -->
+        <div class="container hero-content">
+            <h1>Welcome to My Portfolio</h1>
+            <p>Showcasing my academic achievements and creative projects</p>
+            <a href="#projects" class="hero-btn">View Projects</a>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <!-- 项目1 -->
+                <div class="project-card">
+                    <a href="project_01.html">
+                        <img src="asset/img/主图/PJ 1.jpg" alt="Project 1" class="project-img">
+                        <h3>Project 1 Title</h3>
+                        <p>Brief description of Project 1 - replace with your own content</p>
+                    </a>
+                </div>
+                
+                <!-- 项目2 -->
+                <div class="project-card">
+                    <a href="project_01.html">
+                        <img src="asset/img/主图/PJ 2.jpg" alt="Project 2" class="project-img">
+                        <h3>Project 2 Title</h3>
+                        <p>Brief description of Project 2 - replace with your own content</p>
+                    </a>
+                </div>
+                
+                <!-- 项目3 -->
+                <div class="project-card">
+                    <a href="project_01.html">
+                        <img src="asset/img/主图/PJ 3.jpg" alt="Project 3" class="project-img">
+                        <h3>Project 3 Title</h3>
+                        <p>Brief description of Project 3 - replace with your own content</p>
+                    </a>
+                </div>
+                
+                <!-- 项目4 -->
+                <div class="project-card">
+                    <a href="project_01.html">
+                        <img src="asset/img/主图/PJ 4.jpg" alt="Project 4" class="project-img">
+                        <h3>Project 4 Title</h3>
+                        <p>Brief description of Project 4 - replace with your own content</p>
+                    </a>
+                </div>
+                
+                <!-- 项目5 -->
+                <div class="project-card">
+                    <a href="project_01.html">
+                        <img src="asset/img/主图/PJ 5.jpg" alt="Project 5" class="project-img">
+                        <h3>Project 5 Title</h3>
+                        <p>Brief description of Project 5 - replace with your own content</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 图片集 -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Image Gallery</h2>
+            <p>Explore my collection of creative works and project visuals.</p>
+            <div class="gallery-preview">
+                <div class="gallery-grid-preview">
+                    <!-- 缩略图预览 -->
+                    <div class="gallery-preview-item"><img src="asset/img/renderPictures/微信图片_20250828154615_136_119.png" alt="Gallery Preview"></div>
+                    <div class="gallery-preview-item"><img src="asset/img/renderPictures/微信图片_20250828154627_137_119.jpg" alt="Gallery Preview"></div>
+                    <div class="gallery-preview-item"><img src="asset/img/renderPictures/微信图片_20250828154628_138_119.jpg" alt="Gallery Preview"></div>
+                    <div class="gallery-preview-item"><img src="asset/img/renderPictures/微信图片_20250828154628_139_119.jpg" alt="Gallery Preview"></div>
+                </div>
+                <a href="render_gallery.html" class="btn gallery-btn">View Full Gallery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-flex-container">
+                    <img src="https://via.placeholder.com/200" alt="个人照片" class="profile-img">
+                    <div class="bio">
+                        <h3>Your Name</h3>
+                    <p>Creative professional with expertise in [your field]. Passionate about creating innovative solutions and delivering exceptional results. Experienced in [key skills or areas] with a strong focus on [your core values].</p>
+                    </div>
+                </div>
+                <div class="resume-sections">
+                            <div class="resume-section">
+                                <h4><i class="fas fa-graduation-cap"></i> Education & Training</h4>
+                                <ul>
+                                    <li>[Year] [Degree] - <strong>[University]</strong>, [Location]</li>
+                                    <li>[Year] [Degree] - <strong>[University]</strong>, [Location]</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="resume-section">
+                                <h4><i class="fas fa-briefcase"></i> Work Experience</h4>
+                                <ul>
+                                    <p><strong>[Date Range] [Job Title] - [Company]</strong></p>
+                                    <li>[Key responsibility or achievement]</li>
+                                    <li>[Key responsibility or achievement]</li>
+                                    <li>[Key responsibility or achievement]</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="resume-section">
+                                <h4><i class="fas fa-pencil-ruler"></i> Skills</h4>
+                                <ul>
+                                    <li>[Skill 1]</li>
+                                    <li>[Skill 2]</li>
+                                    <li>[Skill 3]</li>
+                                    <li>[Skill 4]</li>
+                                    <li>Software: [Software 1], [Software 2], [Software 3]</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="resume-section">
+                                <h4><i class="fas fa-language"></i> Languages</h4>
+                                <div class="language-progress">
+                                    <div class="language-item">
+                                        <div class="language-label">
+                                            <span>[Language 1]</span>
+                                            <span>[Proficiency Level]</span>
+                                        </div>
+                                        <div class="progress-bar-container">
+                                            <div class="progress-bar" style="width: [Percentage]%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="language-item">
+                                        <div class="language-label">
+                                            <span>[Language 2]</span>
+                                            <span>[Proficiency Level]</span>
+                                        </div>
+                                        <div class="progress-bar-container">
+                                            <div class="progress-bar" style="width: [Percentage]%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> Email: your.email@example.com</p>
+                <p><i class="fas fa-phone"></i> Phone: +[Your Phone Number]</p>
+                <p><i class="fas fa-map-marker-alt"></i> Address: [Your City, Country]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <p>© [Year] Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- 脚本 -->
+    <script>
+        // 汉堡菜单功能
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // 图片轮播功能 - 平滑过渡效果
+        let slideIndex = 0;
+        const slides = document.getElementsByClassName("slide");
+        
+        // 初始化显示第一张图片
+        function initSlides() {
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slides[0].style.display = "block";
+        }
+        
+        function showSlides() {
+            // 隐藏当前幻灯片（添加淡出效果）
+            slides[slideIndex].style.opacity = "0";
+            slides[slideIndex].style.transition = "opacity 1s ease-in-out";
+            
+            // 增加索引并循环
+            slideIndex++;
+            if (slideIndex >= slides.length) {
+                slideIndex = 0;
+            }
+            
+            // 显示下一张幻灯片（添加淡入效果）
+            slides[slideIndex].style.display = "block";
+            
+            // 延迟一小段时间后开始淡入
+            setTimeout(() => {
+                slides[slideIndex].style.opacity = "1";
+                slides[slideIndex].style.transition = "opacity 1s ease-in-out";
+            }, 10);
+            
+            // 设置4秒后自动切换到下一张幻灯片
+            setTimeout(showSlides, 4000);
+        }
+        
+        // 初始化轮播
+        initSlides();
+        setTimeout(showSlides, 4000);
+    </script>
+</body>
+</html>
